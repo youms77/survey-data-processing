@@ -1,0 +1,43 @@
+{
+  "id": "survey-data-processing",
+  "type": "academic",
+  "title": {
+    "fr": "Traitement de données d'enquêtes",
+    "en": "Survey data processing"
+  },
+  "summary": {
+    "fr": "Apurement et redressement de l'enquête emploi du Cameroun (2010), puis exploitation d'une enquête auprès des étudiants de l'ISSEA.",
+    "en": "Cleaning and weighting of Cameroon's 2010 employment survey, then analysis of a survey of ISSEA students."
+  },
+  "description": {
+    "fr": [
+      "Ce projet réunit deux travaux. Le premier traite le fichier de la deuxième Enquête sur l'emploi et le secteur informel au Cameroun (EESI 2, 2010), qui compte 34 504 lignes et 350 variables : identifiants, doublons, non-réponse, incohérences, puis calage sur des informations auxiliaires. Le second exploite une enquête par sondage stratifié sur les conditions d'études à l'ISSEA en 2026.",
+      "Pour l'EESI 2, 102 copies strictes et 86 anomalies ont été traitées ; le taux de réponse des ménages atteint 97,2 %. Pour l'enquête auprès des étudiants, 41 % des quelque 440 étudiants de la formation initiale se déclarent satisfaits de leur environnement d'études, et l'accès au numérique constitue la principale insuffisance."
+    ],
+    "en": [
+      "This project brings together two pieces of work. The first processes the file of the second survey on employment and the informal sector in Cameroon (EESI 2, 2010), which has 34,504 rows and 350 variables: identifiers, duplicates, non-response, inconsistencies, then calibration on auxiliary information. The second analyses a stratified sample survey on study conditions at ISSEA in 2026.",
+      "For EESI 2, 102 exact copies and 86 anomalies were processed; the household response rate is 97.2%. For the student survey, 41% of the 440 or so students in initial training say they are satisfied with their study environment, and digital access is the main shortcoming."
+    ]
+  },
+  "methods": ["Survey weighting", "Calibration", "Imputation"],
+  "tools": ["SPSS", "Python"],
+  "date": "2026",
+  "authors": ["YOUMBI BILLONG Joël"],
+  "role": {
+    "fr": "Travail académique collectif.",
+    "en": "Collective academic project."
+  },
+  "languages": {
+    "report": ["fr"],
+    "app": []
+  },
+  "links": {
+    "repo": "https://github.com/youms77/survey-data-processing",
+    "demo": null,
+    "report_fr": "https://github.com/youms77/survey-data-processing/blob/main/Rapport_EESI2_FR.pdf",
+    "report_en": null,
+    "report_fr_2": "https://github.com/youms77/survey-data-processing/blob/main/Rapport_ECE_ISSEA_FR.pdf"
+  },
+  "cover": null,
+  "status": "finished"
+}
